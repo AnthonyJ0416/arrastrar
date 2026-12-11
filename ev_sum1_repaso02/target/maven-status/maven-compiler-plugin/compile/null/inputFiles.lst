@@ -1,0 +1,14 @@
+C:\Users\Hp\Desktop\progra_av2_repasos\ev_sum1_repaso02\src\main\java\ec\edu\uce\pa\paquete\application\AsignaturaService.java
+C:\Users\Hp\Desktop\progra_av2_repasos\ev_sum1_repaso02\src\main\java\ec\edu\uce\pa\paquete\application\EstudianteService.java
+C:\Users\Hp\Desktop\progra_av2_repasos\ev_sum1_repaso02\src\main\java\ec\edu\uce\pa\paquete\domain\model\Asignatura.java
+C:\Users\Hp\Desktop\progra_av2_repasos\ev_sum1_repaso02\src\main\java\ec\edu\uce\pa\paquete\domain\model\Auditoria.java
+C:\Users\Hp\Desktop\progra_av2_repasos\ev_sum1_repaso02\src\main\java\ec\edu\uce\pa\paquete\domain\model\Estudiante.java
+C:\Users\Hp\Desktop\progra_av2_repasos\ev_sum1_repaso02\src\main\java\ec\edu\uce\pa\paquete\domain\repository\AsignaturaRepository.java
+C:\Users\Hp\Desktop\progra_av2_repasos\ev_sum1_repaso02\src\main\java\ec\edu\uce\pa\paquete\domain\repository\AuditoriaRepository.java
+C:\Users\Hp\Desktop\progra_av2_repasos\ev_sum1_repaso02\src\main\java\ec\edu\uce\pa\paquete\domain\repository\EstudianteRepository.java
+C:\Users\Hp\Desktop\progra_av2_repasos\ev_sum1_repaso02\src\main\java\ec\edu\uce\pa\paquete\infraestructure\interceptor\AuditarOperacion.java
+C:\Users\Hp\Desktop\progra_av2_repasos\ev_sum1_repaso02\src\main\java\ec\edu\uce\pa\paquete\infraestructure\interceptor\AuditarOperacionInterceptor.java
+C:\Users\Hp\Desktop\progra_av2_repasos\ev_sum1_repaso02\src\main\java\ec\edu\uce\pa\paquete\infraestructure\persistence\AsignaturaRepositoryImpl.java
+C:\Users\Hp\Desktop\progra_av2_repasos\ev_sum1_repaso02\src\main\java\ec\edu\uce\pa\paquete\infraestructure\persistence\AuditoriaRepositoryImpl.java
+C:\Users\Hp\Desktop\progra_av2_repasos\ev_sum1_repaso02\src\main\java\ec\edu\uce\pa\paquete\infraestructure\persistence\EstudianteRepositoryImpl.java
+C:\Users\Hp\Desktop\progra_av2_repasos\ev_sum1_repaso02\src\main\java\ec\edu\uce\pa\paquete\Main.java
